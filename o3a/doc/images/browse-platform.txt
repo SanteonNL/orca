@@ -1,0 +1,34 @@
+Env:    act                                                             <enter>  List resources                                        ___ ____ __ _
+Tenant: fxc                                                             <tab>    Switch to the ORCA store                             / _ \|_ // _` |
+Store:  https://fhir-store.example                                      <r>      Recount                                              \___/___/\__,_|
+Mode:   read-write                                                      <esc>    Back
+Config: ~/.o3a/config.json                                              <?>      All keys
+
+╔═══════════════════════════════════════════════════════ Browse FHIR resources (platform act) ═══════════════════════════════════════════════════════╗
+║RESOURCE TYPE                     COUNT                   WHAT                                                                                      ║
+║Patient                           1                       the subject of nearly everything: requests, plans, tasks, clinical data                   ║
+║Organization                      0                       care providers; their practitioner roles hang under them                                  ║
+║Practitioner                      0                       people; their practitioner roles hang under them                                          ║
+║PlanDefinition                    0                       templates for care plans, shared by all patients                                          ║
+║Questionnaire                     0                       question lists, shared by all patients; their responses hang under them                   ║
+║AuditEvent                        0                       log of who did what (can be very large)                                                   ║
+║SearchParameter                   0                       custom searches defined on the store                                                      ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+Top-level resource types of the platform store

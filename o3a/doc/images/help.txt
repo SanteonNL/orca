@@ -1,0 +1,34 @@
+Env:    act                                                             <enter>  Open             <c>      Switch env/tenant           ___ ____ __ _
+Tenant: fxc                                                             <d>      View JSON        <b>      Browse all resources       / _ \|_ // _` |
+Store:  https://fhir-store.example                                      </>      Filter           <q>      Quit                       \___/___/\__,_|
+Mode:   read-write                                                      <r>      Reload           <?>      All keys
+Config: ~/.o3a/config.json      ╔════════════════════════════════ Keys — <esc> close ════════════════════════════════╗
+                                ║On this page                                                                        ║
+┌───────────────────────────────║  <enter>               Open                                                        ║───────────────────────────────┐
+│ID     STATUS      INTENT   COD║  <d>                   View JSON                                                   ║        UPDATED                │
+│sr-1   active      order    Tel║  </>                   Filter                                                      ║        2026-11-18 11:00:00    │
+│sr-2   completed   order       ║  <r>                   Reload                                                      ║ow id                          │
+│                               ║  <esc>                 Cancel / clear                                              ║                               │
+│                               ║  <c>                   Switch env/tenant                                           ║                               │
+│                               ║  <b>                   Browse all resources                                        ║                               │
+│                               ║  <q>                   Quit                                                        ║                               │
+│                               ║                                                                                    ║                               │
+│                               ║Everywhere                                                                          ║                               │
+│                               ║  ↑ ↓  j k              Move the selection                                          ║                               │
+│                               ║  PgUp PgDn             Move a screen                                               ║                               │
+│                               ║  g  G                  First / last row                                            ║                               │
+│                               ║  <esc>                 Back, or first: cancel a running request / clear a filter   ║                               │
+│                               ║  <?>                   This help                                                   ║                               │
+│                               ║  ctrl-c                Quit                                                        ║                               │
+│                               ║  click                 Select a row                                                ║                               │
+│                               ║  double-click          Same as <enter> on that row                                 ║                               │
+│                               ║  double-click a panel  Back to that panel's page                                   ║                               │
+│                               ║  wheel                 Scroll                                                      ║                               │
+│                               ║  shift + drag          Select text to copy (the mouse is otherwise used by o3a)    ║                               │
+│                               ║                                                                                    ║                               │
+│                               ╚════════════════════════════════════════════════════════════════════════════════════╝                               │
+│                                                                                                                                                    │
+│                                                                                                                                                    │
+│                                                                                                                                                    │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+2 ServiceRequests loaded — ⚠ 1 without encounter or workflow id

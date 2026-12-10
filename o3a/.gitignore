@@ -1,0 +1,7 @@
+# Build output and debugger binaries
+/o3a
+/o3a.exe
+__debug_bin*
+
+# Never commit local output: it can contain patient data (o3a itself writes to ~/.o3a)
+/output/
