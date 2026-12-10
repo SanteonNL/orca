@@ -1,0 +1,34 @@
+Env:    act                                                             <enter>  CarePlan details    <s>      CarePlan status          ___ ____ __ _
+Tenant: fxc                                                             <d>      View JSON           <h>      Patient history         / _ \|_ // _` |
+Store:  https://fhir-store.example                                      <esc>    Back                <a>      Patient audit trail     \___/___/\__,_|
+Mode:   read-write                                                      <o>      Open in Backoffice  <r>      Reload
+Config: ~/.o3a/config.json                                              <m>      Move event-basedOn  <?>      All keys
+
+┌──────────────────────────────────────────────────────────────── ServiceRequest/sr-2 ───────────────────────────────────────────────────────────────┐
+│ID:     sr-2                                                   Subject: Patient/p2                                                                  │
+│Status: completed                                              Warning: ⚠ no encounter or workflow id                                               │
+│Intent: order                                                                                                                                       │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌───────────────────────────────────────────────────────────── Patient/p2 (ORCA act/fxc) ────────────────────────────────────────────────────────────┐
+│ID:   p2                                                               Birth date: 1950-01-02                                                       │
+│BSN:  999990002                                                        Gender:     male                                                             │
+│Name: Jan Jansen                                                                                                                                    │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+╔════════════════════════════════════════════════════════════ Platform CarePlans(act)[2] ════════════════════════════════════════════════════════════╗
+║ID                  STATUS             CONDITION             ORCA TASK (event-basedOn)             PLATFORM PATIENT             UPDATED             ║
+║pf-cp-1             active             COPD                  t-main                                pf-p1                                            ║
+║pf-cp-2             draft              Hartfalen             t-x, t-y                              pf-p1                                            ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+2 platform CarePlans for 1 platform Patient(s)

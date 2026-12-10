@@ -1,0 +1,34 @@
+Env:    act                                                             <enter>  Open             <c>      Switch env/tenant           ___ ____ __ _
+Tenant: fxc                                                             <d>      View JSON        <b>      Browse all resources       / _ \|_ // _` |
+Store:  https://fhir-store.example                                      </>      Filter           <q>      Quit                       \___/___/\__,_|
+Mode:   read-write                                                      <r>      Reload           <?>      All keys
+Config: ~/.o3a/config.json                                              <esc>    Cancel / clear
+
+╔════════════════════════════════════════════════════════════ ServiceRequests(act/fxc)[2] ═══════════════════════════════════════════════════════════╗
+║ID     STATUS      INTENT   CODE             SUBJECT      REQUESTER   PERFORMER   REASON     ENCOUNTER / WORKFLOW            UPDATED                ║
+║sr-1   active      order    Telemonitoring   999990001    URA-1       Faux Care   COPD [x]   enc: ENC-77                     2026-11-18 11:00:00    ║
+║sr-2   completed   order                     Patient/p2                                      ⚠ no encounter or workflow id                          ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+2 ServiceRequests loaded — ⚠ 1 without encounter or workflow id

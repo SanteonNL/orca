@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1276" height="628" viewBox="0 0 1276.0 628.0">
+<rect width="100%" height="100%" rx="6" fill="#000000"/>
+<g transform="translate(8 8)" font-family="'Cascadia Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14">
+<text x="0.0" y="13.5" fill="#ffa500" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Env:    </text>
+<text x="67.2" y="13.5" fill="#00ffff" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">act</text>
+<text x="604.8" y="13.5" fill="#1e90ff" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;enter&gt;  </text>
+<text x="680.4" y="13.5" fill="#ffffff" textLength="252.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">List resources                </text>
+<text x="1125.6" y="13.5" fill="#ffa500" textLength="117.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> ___ ____ __ _</text>
+<text x="0.0" y="31.5" fill="#ffa500" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Tenant:</text>
+<text x="67.2" y="31.5" fill="#ffffff" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">fxc</text>
+<text x="604.8" y="31.5" fill="#1e90ff" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;tab&gt;    </text>
+<text x="680.4" y="31.5" fill="#ffffff" textLength="252.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Switch to the platform store  </text>
+<text x="1125.6" y="31.5" fill="#ffa500" textLength="126.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">/ _ \|_ // _` |</text>
+<text x="0.0" y="49.5" fill="#ffa500" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Store: </text>
+<text x="58.8" y="49.5" fill="#ffffff" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> https://fhir-store.example</text>
+<text x="285.6" y="49.5" fill="#1e90ff" textLength="394.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                      &lt;r&gt;      </text>
+<text x="680.4" y="49.5" fill="#ffffff" textLength="252.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Recount                       </text>
+<text x="1125.6" y="49.5" fill="#ffa500" textLength="126.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">\___/___/\__,_|</text>
+<text x="0.0" y="67.5" fill="#ffa500" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Mode:  </text>
+<text x="58.8" y="67.5" fill="#ffffff" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> read-write</text>
+<text x="604.8" y="67.5" fill="#1e90ff" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;esc&gt;    </text>
+<text x="680.4" y="67.5" fill="#ffffff" textLength="252.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Back                          </text>
+<text x="0.0" y="85.5" fill="#ffa500" textLength="218.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Config: ~/.o3a/config.json</text>
+<text x="218.4" y="85.5" fill="#1e90ff" textLength="462.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                              &lt;?&gt;      </text>
+<text x="680.4" y="85.5" fill="#ffffff" textLength="252.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">All keys                      </text>
+<text x="0.0" y="121.5" fill="#87cefa" textLength="470.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">╔═══════════════════════════════════════════════════════</text>
+<text x="470.4" y="121.5" fill="#00ffff" textLength="319.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> Browse FHIR resources (ORCA act/fxc) </text>
+<text x="789.6" y="121.5" fill="#87cefa" textLength="470.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">═══════════════════════════════════════════════════════╗</text>
+<text x="0.0" y="139.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="139.5" fill="#ffffff" textLength="109.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">RESOURCE TYPE</text>
+<text x="294.0" y="139.5" fill="#ffffff" textLength="42.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">COUNT</text>
+<text x="495.6" y="139.5" fill="#ffffff" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">WHAT</text>
+<text x="1251.6" y="139.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<rect x="8.4" y="144.0" width="1243.2" height="18.0" fill="#00ffff"/>
+<text x="0.0" y="157.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="157.5" fill="#000000" textLength="1243.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Patient                           1                       the subject of nearly everything: requests, plans, tasks, clinical data                   </text>
+<text x="1251.6" y="157.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="175.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="175.5" fill="#ffffff" textLength="100.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Organization</text>
+<text x="294.0" y="175.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">0</text>
+<text x="495.6" y="175.5" fill="#808080" textLength="470.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">care providers; their practitioner roles hang under them</text>
+<text x="1251.6" y="175.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="193.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="193.5" fill="#ffffff" textLength="100.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Practitioner</text>
+<text x="294.0" y="193.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">0</text>
+<text x="495.6" y="193.5" fill="#808080" textLength="403.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">people; their practitioner roles hang under them</text>
+<text x="1251.6" y="193.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="211.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="211.5" fill="#ffffff" textLength="117.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">PlanDefinition</text>
+<text x="294.0" y="211.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">0</text>
+<text x="495.6" y="211.5" fill="#808080" textLength="403.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">templates for care plans, shared by all patients</text>
+<text x="1251.6" y="211.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="229.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="229.5" fill="#ffffff" textLength="109.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Questionnaire</text>
+<text x="294.0" y="229.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">1</text>
+<text x="495.6" y="229.5" fill="#808080" textLength="596.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">question lists, shared by all patients; their responses hang under them</text>
+<text x="1251.6" y="229.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="247.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="247.5" fill="#ffffff" textLength="84.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">AuditEvent</text>
+<text x="294.0" y="247.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">0</text>
+<text x="495.6" y="247.5" fill="#808080" textLength="327.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">log of who did what (can be very large)</text>
+<text x="1251.6" y="247.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="265.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="265.5" fill="#ffffff" textLength="126.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">SearchParameter</text>
+<text x="294.0" y="265.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">0</text>
+<text x="495.6" y="265.5" fill="#808080" textLength="302.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">custom searches defined on the store</text>
+<text x="1251.6" y="265.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="283.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="283.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="301.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="301.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="319.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="319.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="337.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="337.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="355.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="355.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="373.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="373.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="391.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="391.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="409.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="409.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="427.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="427.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="445.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="445.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="463.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="463.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="481.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="481.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="499.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="499.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="517.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="517.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="535.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="535.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="553.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="553.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="571.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="571.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="589.5" fill="#87cefa" textLength="1260.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝</text>
+<text x="0.0" y="607.5" fill="#008000" textLength="201.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Top-level resource types</text>
+<text x="201.6" y="607.5" fill="#ffffff" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> of the ORCA store</text>
+</g>
+</svg>

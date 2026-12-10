@@ -1,0 +1,34 @@
+Env:    act                                                             <enter>  Open             <?>      All keys                    ___ ____ __ _
+Tenant: fxc                                                             <d>      View JSON                                            / _ \|_ // _` |
+Store:  https://fhir-store.example                                      <esc>    Back                                                 \___/___/\__,_|
+Mode:   read-write                                                      <h>      History
+Config: ~/.o3a/config.json                                              <a>      Audit trail
+
+┌───────────────────────────────────────────────────────────── Patient/p2 (ORCA act/fxc) ────────────────────────────────────────────────────────────┐
+│ID:   p2                                                               Birth date: 1950-01-02                                                       │
+│BSN:  999990002                                                        Gender:     male                                                             │
+│Name: Jan Jansen                                                                                                                                    │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+╔════════════════════════════════════════════════════════════════════ Patient/p2 ════════════════════════════════════════════════════════════════════╗
+║                              RESOURCE                                  VIA                                               COUNT                     ║
+║↳ under it                    ServiceRequest                            ServiceRequest.subject                            2                         ║
+║↳ under it                    CarePlan                                  CarePlan.subject                                  1                         ║
+║↳ under it                    Task                                      Task.patient                                      2                         ║
+║↳ under it                    Condition                                 Condition.subject                                 0                         ║
+║↳ under it                    Observation                               Observation.subject                               0                         ║
+║↳ under it                    Flag                                      Flag.subject                                      0                         ║
+║↳ under it                    QuestionnaireResponse                     QuestionnaireResponse.subject                     0                         ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+↳ what hangs under it, → what it points at

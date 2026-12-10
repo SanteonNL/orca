@@ -1,0 +1,34 @@
+Env:    act                                                             <enter>  CarePlan details    <t>      Retarget a CarePlan      ___ ____ __ _
+Tenant: fxc                                                             <d>      View JSON           <s>      Task status             / _ \|_ // _` |
+Store:  https://fhir-store.example                                      <esc>    Back                <h>      Task history            \___/___/\__,_|
+Mode:   read-write                                                      <o>      Open in Backoffice  <a>      Task audit trail
+Config: ~/.o3a/config.json                                              <m>      Move event-basedOn  <?>      All keys
+
+┌──────────────────────────────────────────────────────────────── ServiceRequest/sr-2 ───────────────────────────────────────────────────────────────┐
+│ID:     sr-2                                                   Subject: Patient/p2                                                                  │
+│Status: completed                                              Warning: ⚠ no encounter or workflow id                                               │
+│Intent: order                                                                                                                                       │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────── Task/t-main (ORCA act/fxc) ────────────────────────────────────────────────────────────┐
+│ID:     t-main                                                              For:      Patient/p2                                                    │
+│Status: accepted                                                            Based on: CarePlan/cp-1                                                 │
+│Focus:  ServiceRequest/sr-2                                                 Version:  3                                                             │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+╔═════════════════════════════════════════════════ Platform CarePlans referencing this Task(act)[1] ═════════════════════════════════════════════════╗
+║ID                  STATUS             CONDITION             ORCA TASK (event-basedOn)             PLATFORM PATIENT             UPDATED             ║
+║pf-cp-1             active             COPD                  t-main                                pf-p1                                            ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+1 of the patient's 2 platform CarePlans reference this Task (event-basedOn)

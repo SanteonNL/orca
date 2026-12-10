@@ -1,0 +1,34 @@
+Env:    act                                                             <enter>  Confirm                                               ___ ____ __ _
+Tenant: fxc                                                             <esc>    Cancel                                               / _ \|_ // _` |
+Store:  https://fhir-store.example                                      <?>      All keys                                             \___/___/\__,_|
+Mode:   read-write
+Config: ~/.o3a/config.json
+
+┌──────────────────────────────────────────────────────────────── ServiceRequest/sr-2 ───────────────────────────────────────────────────────────────┐
+│ID:     sr-2                                                   Subject: Patient/p2                                                                  │
+│Status: completed                                              Warning: ⚠ no encounter or workflow id                                               │
+│Intent: order                                                                                                                                       │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────── RETARGET a platform CarePlan (platform act + ORCA act/fxc) ────────────────────────────────────────────┐
+│Task:     Task/t-sub2 (ready)                                                                                                                       │
+│CarePlan: CarePlan/pf-cp-1 (active, COPD)                                                                                                           │
+│Change:   its event-basedOn: Task/t-main → Task/t-sub2                                                                                              │
+│Then:     Task/t-sub2 status ready → in-progress                                                                                                    │
+│And:      old Task/t-main → cancelled, if it exists in ORCA act/fxc                                                                                 │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+╔══════════════════════════════════ Retarget which CarePlan to this Task? Platform CarePlans of the patient(act)[2] ═════════════════════════════════╗
+║ID                  STATUS             CONDITION             ORCA TASK (event-basedOn)             PLATFORM PATIENT             UPDATED             ║
+║pf-cp-1             active             COPD                  t-main                                pf-p1                                            ║
+║pf-cp-2             draft              Hartfalen             t-x, t-y                              pf-p1                                            ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ Type 'retarget' and press enter to apply:                                                                                                          │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+Select the CarePlan that should reference this Task

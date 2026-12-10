@@ -1,0 +1,34 @@
+Env:    act                                                             <enter>  View JSON                                             ___ ____ __ _
+Tenant: fxc                                                             <r>      Reload                                               / _ \|_ // _` |
+Store:  https://fhir-store.example                                      <esc>    Back                                                 \___/___/\__,_|
+Mode:   read-write                                                      <?>      All keys
+Config: ~/.o3a/config.json
+
+┌──────────────────────────────────────────────────────────────── ServiceRequest/sr-2 ───────────────────────────────────────────────────────────────┐
+│ID:     sr-2                                                   Subject: Patient/p2                                                                  │
+│Status: completed                                              Warning: ⚠ no encounter or workflow id                                               │
+│Intent: order                                                                                                                                       │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+╔═══════════════════════════════════════════════════ Audit trail of Task/t-main (ORCA act/fxc)[2] ═══════════════════════════════════════════════════╗
+║RECORDED                     ACTION          WHAT                              OUTCOME                  WHO                        SOURCE           ║
+║2026-11-03 11:00:00          update          RESTful Operation update          success                  Dr. A. Jansen              ORCA             ║
+║2026-11-01 11:00:00          create          rest                              serious failure          integration-user                            ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+2 audit event(s), newest first
