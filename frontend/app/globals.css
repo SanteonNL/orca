@@ -157,3 +157,20 @@
     color: #222222;
   }
 }
+
+/* The renderer builds a question's label from an asterisk span and a second, inline-flex span
+   holding the text. Both default to a baseline that puts the asterisk on a line of its own and
+   drops a label of two lines or more below its own field. */
+label.MuiTypography-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+
+/* Date and number fields sit flush with the top of their row where every other field sits a few
+   pixels in, which left their labels reading lower than the ones above and below them. */
+[data-test='q-item-date-box'] label.MuiTypography-label,
+[data-test='q-item-decimal-box'] label.MuiTypography-label,
+[data-test='q-item-integer-box'] label.MuiTypography-label {
+  margin-top: -2px;
+}
