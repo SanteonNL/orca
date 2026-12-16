@@ -1,0 +1,34 @@
+Env:    act                                                             <space>  Keep / delete                                         ___ ____ __ _
+Tenant: fxc                                                             <h>      Hard delete on/off                                   / _ \|_ // _` |
+Store:  https://fhir-store.example                                      <enter>  Confirm                                              \___/___/\__,_|
+Mode:   read-write                                                      <esc>    Cancel
+Config: ~/.o3a/config.json                                              <?>      All keys
+
+╔═════════════════════════════════════════════════ HARD DELETE ServiceRequest/sr-2 from ORCA act/fxc ════════════════════════════════════════════════╗
+║TYPE                        ID        STATUS        ACTION           NOTE / RESULT                                                                  ║
+║ServiceRequest              sr-2      completed     DELETE (fixed)                                                                                  ║
+║Patient                     p2                      DELETE           SHARED: subject of 1 other ServiceRequest(s) — <space> to keep                 ║
+║CarePlan                    cp-1      active        DELETE           SHARED: 1 activity reference(s) to Tasks outside this list — <space> to keep   ║
+║Task                        t-main    accepted      DELETE                                                                                          ║
+║└─ Task                     t-sub2    ready         DELETE                                                                                          ║
+║└─ Task                     t-sub     completed     DELETE                                                                                          ║
+║  └─ Questionnaire          q-1       active        keep (fixed)     never deleted: has no reference to this ServiceRequest or its Tasks            ║
+║  └─ QuestionnaireResponse  qr-1      completed     DELETE (fixed)   deleted with Task/t-sub, which references it                                   ║
+║  └─ QuestionnaireResponse  qr-gone   (not found)   keep (fixed)     does not exist                                                                 ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ Type 'hard delete' and press enter to delete:                                                                                                      │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+7 resource(s) will be HARD deleted (history removed too, cannot be restored in the store)

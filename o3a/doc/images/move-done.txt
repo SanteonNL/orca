@@ -1,0 +1,34 @@
+Env:    act                                                             <esc>    Back                                                  ___ ____ __ _
+Tenant: fxc                                                             <?>      All keys                                             / _ \|_ // _` |
+Store:  https://fhir-store.example                                                                                                    \___/___/\__,_|
+Mode:   read-write
+Config: ~/.o3a/config.json
+
+┌──────────────────────────────────────────────────────────────── ServiceRequest/sr-2 ───────────────────────────────────────────────────────────────┐
+│ID:     sr-2                                                   Subject: Patient/p2                                                                  │
+│Status: completed                                              Warning: ⚠ no encounter or workflow id                                               │
+│Intent: order                                                                                                                                       │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌───────────────────────────────────────────────── MOVE event-basedOn (platform act + ORCA act/fxc) ─────────────────────────────────────────────────┐
+│Move: event-basedOn → Task/t-main                                                                                                                   │
+│From: CarePlan/pf-cp-1 (active, COPD)                                                                                                               │
+│To:   CarePlan/pf-cp-2 (draft, Hartfalen)                                                                                                           │
+│Then: Task status accepted → in-progress                                                                                                            │
+│Step: 1/3 done: add event-basedOn → Task/t-main to CarePlan/pf-cp-2 (now version 3)                                                                 │
+│Step: 2/3 done: remove event-basedOn → Task/t-main from CarePlan/pf-cp-1 (now version 8)                                                            │
+│Step: 3/3 done: set ORCA Task/t-main status accepted → in-progress (now version 4)                                                                  │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+╔═════════════════════════════════════ Move to which CarePlan? Other platform CarePlans of Patient/pf-p1(act)[1] ════════════════════════════════════╗
+║ID                  STATUS             CONDITION             ORCA TASK (event-basedOn)             PLATFORM PATIENT             UPDATED             ║
+║pf-cp-2             draft              Hartfalen             t-x, t-y                              pf-p1                                            ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ Type 'move' and press enter to apply:                                                                                                              │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+Moved. The previous versions stay in the stores' history.

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1276" height="628" viewBox="0 0 1276.0 628.0">
+<rect width="100%" height="100%" rx="6" fill="#000000"/>
+<g transform="translate(8 8)" font-family="'Cascadia Mono','DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="14">
+<text x="0.0" y="13.5" fill="#ffa500" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Env:    </text>
+<text x="67.2" y="13.5" fill="#00ffff" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">act</text>
+<text x="604.8" y="13.5" fill="#1e90ff" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;enter&gt;  </text>
+<text x="680.4" y="13.5" fill="#ffffff" textLength="142.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">What changed     </text>
+<text x="1125.6" y="13.5" fill="#ffa500" textLength="117.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> ___ ____ __ _</text>
+<text x="0.0" y="31.5" fill="#ffa500" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Tenant:</text>
+<text x="67.2" y="31.5" fill="#ffffff" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">fxc</text>
+<text x="604.8" y="31.5" fill="#1e90ff" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;d&gt;      </text>
+<text x="680.4" y="31.5" fill="#ffffff" textLength="142.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">View JSON        </text>
+<text x="1125.6" y="31.5" fill="#ffa500" textLength="126.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">/ _ \|_ // _` |</text>
+<text x="0.0" y="49.5" fill="#ffa500" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Store: </text>
+<text x="58.8" y="49.5" fill="#ffffff" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> https://fhir-store.example</text>
+<text x="285.6" y="49.5" fill="#1e90ff" textLength="394.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                      &lt;r&gt;      </text>
+<text x="680.4" y="49.5" fill="#ffffff" textLength="142.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Reload           </text>
+<text x="1125.6" y="49.5" fill="#ffa500" textLength="126.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">\___/___/\__,_|</text>
+<text x="0.0" y="67.5" fill="#ffa500" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Mode:  </text>
+<text x="58.8" y="67.5" fill="#ffffff" textLength="92.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> read-write</text>
+<text x="604.8" y="67.5" fill="#1e90ff" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;esc&gt;    </text>
+<text x="680.4" y="67.5" fill="#ffffff" textLength="142.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Back             </text>
+<text x="0.0" y="85.5" fill="#ffa500" textLength="218.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Config: ~/.o3a/config.json</text>
+<text x="218.4" y="85.5" fill="#1e90ff" textLength="462.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">                                              &lt;?&gt;      </text>
+<text x="680.4" y="85.5" fill="#ffffff" textLength="142.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">All keys         </text>
+<text x="0.0" y="121.5" fill="#87cefa" textLength="546.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">┌────────────────────────────────────────────────────────────────</text>
+<text x="546.0" y="121.5" fill="#00ffff" textLength="176.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> ServiceRequest/sr-2 </text>
+<text x="722.4" y="121.5" fill="#87cefa" textLength="537.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">───────────────────────────────────────────────────────────────┐</text>
+<text x="0.0" y="139.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="8.4" y="139.5" fill="#ffa500" textLength="25.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">ID:</text>
+<text x="67.2" y="139.5" fill="#ffffff" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> sr-2   </text>
+<text x="537.6" y="139.5" fill="#ffa500" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Subject:</text>
+<text x="604.8" y="139.5" fill="#ffffff" textLength="117.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> Patient/p2   </text>
+<text x="1251.6" y="139.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="0.0" y="157.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="8.4" y="157.5" fill="#ffa500" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Status:</text>
+<text x="67.2" y="157.5" fill="#ffffff" textLength="109.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> completed   </text>
+<text x="537.6" y="157.5" fill="#ffa500" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Warning:</text>
+<text x="604.8" y="157.5" fill="#ffffff" textLength="277.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> ⚠ no encounter or workflow id   </text>
+<text x="1251.6" y="157.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="0.0" y="175.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="8.4" y="175.5" fill="#ffa500" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Intent:</text>
+<text x="67.2" y="175.5" fill="#ffffff" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> order   </text>
+<text x="1251.6" y="175.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="0.0" y="193.5" fill="#87cefa" textLength="1260.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘</text>
+<text x="0.0" y="211.5" fill="#87cefa" textLength="453.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">╔═════════════════════════════════════════════════════</text>
+<text x="453.6" y="211.5" fill="#00ffff" textLength="352.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> History of Task/t-main (ORCA act/fxc)[3] </text>
+<text x="806.4" y="211.5" fill="#87cefa" textLength="453.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">═════════════════════════════════════════════════════╗</text>
+<text x="0.0" y="229.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="229.5" fill="#ffffff" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">VERSION</text>
+<text x="226.8" y="229.5" fill="#ffffff" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">CHANGE</text>
+<text x="453.6" y="229.5" fill="#ffffff" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">WHEN</text>
+<text x="781.2" y="229.5" fill="#ffffff" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">STATUS</text>
+<text x="1024.8" y="229.5" fill="#ffffff" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" font-weight="bold">SUMMARY</text>
+<text x="1251.6" y="229.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<rect x="8.4" y="234.0" width="1243.2" height="18.0" fill="#00ffff"/>
+<text x="0.0" y="247.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="247.5" fill="#000000" textLength="1243.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">3                         updated                    2026-11-03 11:00:00                    accepted                                                </text>
+<text x="1251.6" y="247.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="265.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="265.5" fill="#ffa500" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">2</text>
+<text x="226.8" y="265.5" fill="#ffa500" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">updated</text>
+<text x="453.6" y="265.5" fill="#ffa500" textLength="159.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">2026-11-02 11:00:00</text>
+<text x="781.2" y="265.5" fill="#ffa500" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">received</text>
+<text x="1251.6" y="265.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="283.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="8.4" y="283.5" fill="#ffa500" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">1</text>
+<text x="226.8" y="283.5" fill="#ffa500" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">created</text>
+<text x="453.6" y="283.5" fill="#ffa500" textLength="159.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">2026-11-01 11:00:00</text>
+<text x="781.2" y="283.5" fill="#ffa500" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">requested</text>
+<text x="1251.6" y="283.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="301.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="301.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="319.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="319.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="337.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="337.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="355.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="355.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="373.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="373.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="391.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="391.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="409.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="409.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="427.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="427.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="445.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="445.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="463.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="463.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="481.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="481.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="499.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="499.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="517.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="517.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="535.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="535.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="553.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="553.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="571.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="1251.6" y="571.5" fill="#87cefa" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">║</text>
+<text x="0.0" y="589.5" fill="#87cefa" textLength="1260.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝</text>
+<text x="0.0" y="607.5" fill="#008000" textLength="218.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">3 version(s), newest first</text>
+</g>
+</svg>

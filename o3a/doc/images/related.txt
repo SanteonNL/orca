@@ -1,0 +1,34 @@
+Env:    act                                                             <enter>  Open             <a>      Audit trail                 ___ ____ __ _
+Tenant: fxc                                                             <d>      View JSON        <s>      Task status                / _ \|_ // _` |
+Store:  https://fhir-store.example                                      <r>      Reload           <ctrl-t> Delete Task                \___/___/\__,_|
+Mode:   read-write                                                      <esc>    Back             <ctrl-d> Delete ServiceRequest
+Config: ~/.o3a/config.json                                              <h>      History          <?>      All keys
+
+┌──────────────────────────────────────────────────────────────── ServiceRequest/sr-2 ───────────────────────────────────────────────────────────────┐
+│ID:     sr-2                                                   Subject: Patient/p2                                                                  │
+│Status: completed                                              Warning: ⚠ no encounter or workflow id                                               │
+│Intent: order                                                                                                                                       │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+╔═══════════════════════════════════════════════════════════════ Related resources[9] ═══════════════════════════════════════════════════════════════╗
+║TYPE                        ID       STATUS       RELATION                                        SUMMARY                                  UPDATED  ║
+║ServiceRequest              sr-2     completed    selected                                                                                          ║
+║Patient                     p2                    referenced by ServiceRequest.subject, Task.for  999990002 Jan Jansen                              ║
+║CarePlan                    cp-1     active       referenced by Task.basedOn                      Zorgplan                                          ║
+║Task                        t-main   accepted     Task.focus → this ServiceRequest                                                                  ║
+║└─ Task                     t-sub2   ready        part of Task/t-main                                                                               ║
+║└─ Task                     t-sub    completed    part of Task/t-main                             Questionnaire/q-1                                 ║
+║  └─ Questionnaire          q-1      active       referenced by Task.input                        Intake                                            ║
+║  └─ QuestionnaireResponse  qr-1     completed    referenced by Task.output                       http://example.org/Questionnaire/intake           ║
+║  └─ QuestionnaireResponse  qr-gone  (not found)  referenced by Task.output                                                                         ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+9 related resources

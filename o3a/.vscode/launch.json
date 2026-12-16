@@ -1,0 +1,35 @@
+{
+  // For VS Code with this directory (o3a/) opened as the workspace.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // Runs o3a in its own Windows Terminal window (via debug-window.sh) and attaches to it. WSL only.
+      // To skip the prompts, add e.g. "args": ["--env", "tst", "--tenant", "fxc"] to the task in tasks.json.
+      "name": "o3a (new window)",
+      "type": "go",
+      "request": "attach",
+      "mode": "remote",
+      "host": "127.0.0.1",
+      "port": 2345,
+      "preLaunchTask": "o3a: start in new window"
+    },
+    {
+      "name": "o3a",
+      "type": "go",
+      "request": "launch",
+      "mode": "debug",
+      "program": "${workspaceFolder}",
+      // o3a is a full-screen terminal UI: it needs a real terminal, not the Debug Console.
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "o3a (tst/fxc, skip prompts)",
+      "type": "go",
+      "request": "launch",
+      "mode": "debug",
+      "program": "${workspaceFolder}",
+      "args": ["--env", "tst", "--tenant", "fxc"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

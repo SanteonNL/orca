@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      // Opens a new Windows Terminal window running o3a under headless Delve,
+      // and finishes once Delve is ready for the "o3a (new window)" launch config to attach.
+      "label": "o3a: start in new window",
+      "type": "shell",
+      "command": "${workspaceFolder}/debug-window.sh",
+      "presentation": { "reveal": "silent", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}

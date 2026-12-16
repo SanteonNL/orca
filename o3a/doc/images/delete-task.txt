@@ -1,0 +1,34 @@
+Env:    act                                                             <h>      Hard delete on/off                                    ___ ____ __ _
+Tenant: fxc                                                             <enter>  Confirm                                              / _ \|_ // _` |
+Store:  https://fhir-store.example                                      <r>      Reload                                               \___/___/\__,_|
+Mode:   read-write                                                      <esc>    Cancel
+Config: ~/.o3a/config.json                                              <?>      All keys
+
+╔═══════════════════════════════════════════════ DELETE Task/t-main and its subtasks from ORCA act/fxc ══════════════════════════════════════════════╗
+║TYPE                               ID              STATUS             ACTION                  NOTE / RESULT                                         ║
+║Task                               t-main          accepted           DELETE (fixed)          the selected Task                                     ║
+║└─ Task                            t-sub           completed          DELETE (fixed)          deleted with it: part of Task/t-main                  ║
+║  └─ QuestionnaireResponse         qr-1            completed          DELETE (fixed)          deleted with Task/t-sub, which references it          ║
+║└─ Task                            t-sub2          ready              DELETE (fixed)          deleted with it: part of Task/t-main                  ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+║                                                                                                                                                    ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ Type 'delete' and press enter to delete:                                                                                                           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+4 resource(s) will be deleted
